@@ -385,17 +385,14 @@ export default function BlogPostPage() {
       {/* Cover image */}
       {article.coverImage && (
         <div className="container mx-auto px-4 md:px-6 max-w-4xl -mt-6 mb-2">
-          <motion.img
+          <img
             src={article.coverImage}
             srcSet={buildSrcSet(article.coverImage) ?? undefined}
             sizes="(max-width: 768px) calc(100vw - 2rem), 896px"
             alt={article.coverAlt}
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="w-full rounded-2xl object-cover max-h-[360px] shadow-md"
+            className="block h-auto w-full rounded-2xl shadow-md"
             width={1200}
-            height={360}
+            height={630}
             fetchPriority="high"
             decoding="async"
           />
