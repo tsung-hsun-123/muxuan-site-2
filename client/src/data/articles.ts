@@ -31,8 +31,8 @@ export const articles: Article[] = [
     "date": "2026-12-02",
     "readingTime": 3,
     "metaDescription": "冬天護髮從洗頭開始。用舒服的溫水洗頭皮，依髮質調整潤髮位置，再用毛巾吸水、低溫吹髮。跟著四個步驟，讓冬天的頭髮好整理一點。",
-    "coverAlt": "女子在窗邊用毛巾輕按剛洗過的深色髮尾",
-    "coverImage": "/blog/winter-hair-care-routine.webp",
+    "coverAlt": "女子在雨天窗邊用毛巾輕按濕髮尾",
+    "coverImage": "/blog/winter-hair-care-seasonal-cover-v2.webp",
     "authorType": "Organization",
     "content": [
       {
