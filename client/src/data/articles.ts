@@ -23,6 +23,165 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "winter-dry-itchy-scalp",
+    "title": "冬天頭皮又乾又癢？寒流天最容易忽略的3個習慣",
+    "seoTitle": "冬天頭皮乾癢怎麼辦？熱水澡、吹風機與洗髮習慣｜沐璿草本護髮",
+    "excerpt": "寒流天最捨不得的熱水澡、開到最熱的吹風機，還有看到白屑就用力洗，可能正在為難你的頭皮和頭髮。",
+    "category": "頭皮知識",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "readingTime": 6,
+    "metaDescription": "寒流一來，頭皮就又乾又癢？寒冷乾燥的天氣、又燙又久的熱水澡，都可能讓頭皮變乾。了解冬天頭皮乾癢的常見原因，從水溫、吹髮到癢起來時的應對，整理今晚就能開始的照顧方式。",
+    "coverAlt": "剛洗完頭的女性坐在雨天窗邊，以指腹輕按頭皮",
+    "coverImage": "/blog/winter-dry-itchy-scalp.webp",
+    "authorType": "Organization",
+    "content": [
+      {
+        "type": "p",
+        "text": "寒流來的那幾天，濕冷到骨子裡。浴室冷，熱水一開就捨不得關，頭髮也順手多沖了好一會兒。吹風機開到最熱，三兩下吹乾。隔天在辦公室，手又忍不住往頭上抓，梳子上也卡著細細的白屑。晚上洗頭時，你多搓了兩遍，想把它洗乾淨。"
+      },
+      {
+        "type": "p",
+        "text": "冬天的頭皮乾癢，天氣和日常習慣都可能有關。天氣變冷是我們改變不了的，但為了取暖、為了把白屑洗掉而養成的幾個習慣，是可以調整的。"
+      },
+      {
+        "type": "p",
+        "text": "有意思的是，這幾個習慣，不是冬天最讓人放鬆的時刻，就是出於想把頭皮照顧好的心意。下面一個一個拆開來看，也整理了癢起來時可以先做的事，以及什麼情況該請皮膚科醫師看看。"
+      },
+      {
+        "type": "h2",
+        "text": "為什麼一到冬天，頭皮就又乾又癢？"
+      },
+      {
+        "type": "p",
+        "text": "[美國皮膚科醫學會說明乾燥頭皮時](https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/dry-scalp-conditions)提到，在寒冷、濕度低的天氣裡，頭皮可能變乾。馬偕紀念醫院的[秋冬乾燥肌衛教](https://www.mmh.org.tw/know_health_view.php?docid=278)也說，皮脂分泌本來就不多的部位，如果過度清潔、保濕沒做好，水分會加速流失，這就是冬天皮膚容易乾燥、脫屑、搔癢的原因。"
+      },
+      {
+        "type": "h2",
+        "text": "冬天再自然不過的3個習慣，可能正在為難你的頭皮和頭髮"
+      },
+      {
+        "type": "h3",
+        "text": "1. 又燙又久的熱水澡"
+      },
+      {
+        "type": "p",
+        "text": "寒流天站在熱水下，很難捨得關水。但美國皮膚科醫學會提醒，長時間的熱水澡可能讓皮膚變乾；他們的[乾燥肌建議](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin)是淋浴控制在 5 到 10 分鐘，用溫水，不用熱水。"
+      },
+      {
+        "type": "p",
+        "text": "洗完頭如果頭皮立刻覺得緊繃，可以先從水溫調整起。洗頭到吹乾的完整順序，可以參考[冬天洗頭、吹頭髮的 4 個步驟](/blog/winter-hair-care-routine)。"
+      },
+      {
+        "type": "h3",
+        "text": "2. 開到最熱的吹風機"
+      },
+      {
+        "type": "p",
+        "text": "濕冷的天氣，頭髮不吹乾就冷，很多人會直接把吹風機開到最熱。[美國皮膚科醫學會的護髮建議](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips)提醒，過多的熱可能傷害頭髮，建議使用低溫或中溫，並減少吹整次數。"
+      },
+      {
+        "type": "h3",
+        "text": "3. 看到白屑，就洗得更用力、換更強的洗髮精"
+      },
+      {
+        "type": "p",
+        "text": "看到梳子上的白屑，第一個念頭常是「沒洗乾淨」，於是多洗一遍、用指甲用力抓洗，或換一瓶清潔力更強的洗髮精。"
+      },
+      {
+        "type": "p",
+        "text": "但美國皮膚科醫學會提到，有些洗護產品會帶走頭皮的天然油脂，讓頭皮乾燥、受刺激；前面提到的馬偕衛教也說明，皮脂分泌較少的部位，若又過度清潔、保濕沒做好，水分會加速流失。如果洗完頭皮反而更緊、更癢，可以先回到溫和的洗法，用指腹輕洗，不用指甲抓。白屑也可能來自頭皮屑或其他狀況，後面會再談到。"
+      },
+      {
+        "type": "h2",
+        "text": "頭皮癢起來的時候，可以先做什麼？"
+      },
+      {
+        "type": "p",
+        "text": "癢的當下，最直接的反應就是抓，但 [NHS 的皮膚癢衛教](https://www.nhs.uk/symptoms/itchy-skin/)提醒，抓可能讓皮膚受傷。可以先試試 NHS 建議的這些方法："
+      },
+      {
+        "type": "ul",
+        "items": [
+          "用指腹輕拍或按壓癢的地方，代替用指甲抓",
+          "用微涼的濕毛巾敷一下",
+          "指甲剪短、保持乾淨平滑",
+          "選擇無香料的洗髮和保養產品"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "挑產品時，美國皮膚科醫學會提醒，「無香料（fragrance-free）」和「無味（unscented）」不一樣：標示無味的產品，可能含有遮蓋氣味的成分，反而刺激乾燥的皮膚。頭皮敏感的人，可以多看一眼標示。"
+      },
+      {
+        "type": "h2",
+        "text": "只是冬天太乾，還是需要看皮膚科？"
+      },
+      {
+        "type": "p",
+        "text": "乾燥不是頭皮癢的唯一原因。美國皮膚科醫學會提到，頭皮屑（常和脂漏性皮膚炎有關）、乾癬、頭癬等狀況，也可能讓頭皮看起來乾燥、脫屑。想分辨這幾種情況，可以看[頭皮乾燥還是脂漏性皮膚炎的 3 種線索](/blog/scalp-flakes-causes)。"
+      },
+      {
+        "type": "p",
+        "text": "依照 NHS 的建議，出現以下情況，就該請醫師評估："
+      },
+      {
+        "type": "ul",
+        "items": [
+          "癢到影響日常生活",
+          "照著自我照顧做了仍沒改善，或反覆發作",
+          "出現新的疹子、腫塊或腫脹",
+          "不只頭皮，全身都很癢"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "看診時，把最近的洗頭習慣、使用的產品和最癢的時段一起告訴醫師，會比一句「頭皮很癢」更有幫助。"
+      },
+      {
+        "type": "h2",
+        "text": "冬天想讓頭皮舒服一點，沐璿可以怎麼幫你"
+      },
+      {
+        "type": "p",
+        "text": "如果頭皮沒有發炎或傷口，只是一到冬天就容易乾、容易緊，溫和的清潔和草本頭皮養護，可以是居家照顧之外的另一個選擇。實際感受因人而異。"
+      },
+      {
+        "type": "p",
+        "text": "可以先看看[草本護髮服務](https://muxuantw.com/services)，或透過[聯絡頁面](https://muxuantw.com/contact)諮詢。預約時告知過敏史、正在使用的藥品和最近的頭皮狀況，讓護理人員了解你的需求。"
+      },
+      {
+        "type": "p",
+        "text": "今晚洗頭時，先試一件事：把水溫往下調一點。如果洗完頭皮還是覺得緊，就在手機裡記下當天的水溫和用的產品。記上幾天，你會更清楚自己的頭皮在冬天需要什麼；若一直沒改善，就帶著這份紀錄去看皮膚科。"
+      },
+      {
+        "type": "ref",
+        "links": [
+          {
+            "text": "美國皮膚科醫學會：Is your dry scalp something more serious?",
+            "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/dry-scalp-conditions"
+          },
+          {
+            "text": "馬偕紀念醫院：揭露五大錯誤保養迷思，告別秋冬乾燥肌",
+            "url": "https://www.mmh.org.tw/know_health_view.php?docid=278"
+          },
+          {
+            "text": "NHS：Itchy skin",
+            "url": "https://www.nhs.uk/symptoms/itchy-skin/"
+          },
+          {
+            "text": "美國皮膚科醫學會：Dermatologists' tips for relieving dry skin",
+            "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+          },
+          {
+            "text": "美國皮膚科醫學會：Tips for healthy hair",
+            "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "winter-hair-care-routine",
     "title": "冬天怎麼洗頭、吹頭髮？從洗到吹的 4 個護髮步驟",
     "seoTitle": "冬天護髮怎麼做？洗頭、潤髮到吹乾的 4 個步驟｜沐璿草本護髮",
