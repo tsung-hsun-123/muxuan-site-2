@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { ChevronRight, Clock, CalendarDays, ArrowLeft } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import PageFooter from "@/components/PageFooter";
+import logo from "@assets/Untitled_design__15_-removebg-preview_1764006141705.png";
 import { getArticleBySlug, articles, type ArticleSection } from "@/data/articles";
 
 function buildSrcSet(url: string): string | undefined {
@@ -418,8 +419,15 @@ export default function BlogPostPage() {
             transition={{ duration: 0.5 }}
             className="mt-12 p-5 rounded-2xl bg-secondary/50 border border-border/40 flex items-start gap-4"
           >
-            <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
-              <span className="text-primary font-bold text-sm">沐</span>
+            <div className="w-10 h-10 rounded-full bg-white border border-border/40 flex items-center justify-center shrink-0 overflow-hidden">
+              <img
+                src={logo}
+                alt="沐璿草本護髮中心 MU HERB 標誌"
+                className="w-full h-full object-contain p-0.5"
+                width={40}
+                height={40}
+                loading="lazy"
+              />
             </div>
             <div>
               <p className="text-sm font-semibold text-foreground mb-0.5">{article.authorType === "Organization" ? "沐璿草本護髮中心" : "葉玉女"}</p>
