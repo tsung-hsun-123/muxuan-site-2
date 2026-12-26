@@ -44,6 +44,10 @@ assert.equal(events()[2][2].send_to, "AW-18424373618/TZJ8CM2l4pIdEPLCttFE");
 // The exact snippet requires a plain-digit href; displayed phone text is independent.
 click("tel:09-01371301");
 assert.equal(events().length, 3);
+// Huashan landline counts as the same Taipei call conversion.
+click("tel:0223967893");
+assert.equal(events().length, 4);
+assert.equal(events()[3][2].send_to, "AW-18424373618/7acVCK6P6ZIdEPLCttFE");
 context.gtag = undefined;
 assert.doesNotThrow(() => click("tel:0901371301"));
 const main = fs.readFileSync(new URL("../client/src/main.tsx", import.meta.url), "utf8");

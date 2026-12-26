@@ -8,7 +8,7 @@ const locations = [
   {
     city: "台北華山店",
     address: "台北市忠孝東路一段108號",
-    phone: "09-01371301",
+    phone: "02-23967893",
     hours: "早上8:30 - 下午3:30",
     closed: "星期日、星期一",
     directions: [
