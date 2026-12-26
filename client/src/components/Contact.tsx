@@ -13,8 +13,14 @@ export default function Contact() {
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-6">
             立即預約您的草本體驗
           </h2>
-          <p className="text-muted-foreground text-lg mb-10">
+          <p className="text-muted-foreground text-lg mb-3">
             讓沐璿為您找回頭皮的健康與自信
+          </p>
+          <p className="text-muted-foreground mb-10">
+            台北、嘉義、新加坡共五間門市，
+            <Link href="/locations" className="text-primary underline underline-offset-4">
+              查看門市資訊
+            </Link>
           </p>
           
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">

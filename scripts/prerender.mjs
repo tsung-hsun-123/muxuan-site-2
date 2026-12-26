@@ -225,7 +225,6 @@ for (const { route, title, desc } of shellRoutes) {
   const outDir = path.join(distDir, route);
   if (route === "locations") {
     // Serve the real directory without JavaScript; React replaces it on startup.
-    html = html.replace(/<div id="seo-content"[^>]*>[\s\S]*?<\/div>/, "");
     const rootStart = html.indexOf('<div id="root">');
     if (rootStart < 0) throw new Error("Locations prerender: root element missing");
     const tags = /<div\b[^>]*>|<\/div>/g;
