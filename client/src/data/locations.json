@@ -84,9 +84,11 @@
     "addressRegion": "高雄市",
     "addressCountry": "TW",
     "phone": "07-5367572",
-    "hours": "營業時間請來電洽詢",
-    "closed": "",
-    "openingHours": [],
+    "hours": "早上9:00 - 下午6:00",
+    "closed": "星期日",
+    "openingHours": [
+      "Mo-Sa 09:00-18:00"
+    ],
     "directions": [],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=高雄市苓雅區福建街48號"
   },

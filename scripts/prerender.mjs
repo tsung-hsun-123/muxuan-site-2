@@ -22,7 +22,7 @@ const locations = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../client/
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 
 function renderLocations() {
-  return `<main class="container mx-auto px-4 py-20"><h1>全台及海外服務據點</h1><div class="grid sm:grid-cols-2 gap-8">${locations.map((loc) => `<section class="bg-white rounded-xl p-8"><h2>${escapeHtml(loc.name)}</h2><address class="not-italic">${escapeHtml(loc.addressLocality)} ${escapeHtml(loc.streetAddress)}<br><a href="tel:${escapeHtml(loc.phone.replace(/\s/g, ""))}">${escapeHtml(loc.phone)}</a></address><p>${escapeHtml(loc.hours)}</p>${loc.closed ? `<p>公休：${escapeHtml(loc.closed)}</p>` : ""}${loc.directions.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}<a href="${escapeHtml(loc.mapUrl)}">查看地圖</a></section>`).join("")}</div></main>`;
+  return `<main class="container mx-auto px-4 py-20"><h1>全台及海外服務據點</h1><div class="grid sm:grid-cols-2 gap-8">${locations.map((loc) => `<section class="bg-white rounded-xl p-8"><h2>${escapeHtml(loc.name)}</h2><address class="not-italic">${escapeHtml(loc.addressLocality)} ${escapeHtml(loc.streetAddress)}<br><a href="tel:${escapeHtml(loc.phone.replace(/\s/g, ""))}">${escapeHtml(loc.phone)}</a></address><p>${escapeHtml(loc.hours)}</p><p>公休：${escapeHtml(loc.closed)}</p>${loc.directions.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}<a href="${escapeHtml(loc.mapUrl)}">查看地圖</a></section>`).join("")}</div></main>`;
 }
 const baseHtmlPath = path.join(distDir, "index.html");
 

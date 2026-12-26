@@ -53,7 +53,7 @@ const locations = [
     name: "高雄店",
     address: "高雄市苓雅區福建街48號",
     phone: "07-5367572",
-    hours: "請來電洽詢",
+    hours: "週一至週六 09:00–18:00",
   },
   {
     name: "新加坡店",
