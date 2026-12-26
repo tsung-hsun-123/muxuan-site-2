@@ -23,6 +23,147 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "why-we-love-black-hair",
+    "title": "為什麼我們喜歡一頭黑髮？從光澤到年輕感的4個理由",
+    "seoTitle": "黑髮的好處有哪些？光澤、年輕感與髮色研究｜沐璿草本護髮",
+    "excerpt": "同一張臉，換了髮色，給人的感覺就不一樣。從光澤、年輕感到陽光下的表現，看看黑髮耐看的理由。",
+    "category": "護髮教學",
+    "date": "2026-12-26",
+    "lastUpdated": "2026-12-26",
+    "readingTime": 5,
+    "metaDescription": "黑髮為什麼看起來特別亮、特別有精神？從髮色與光澤、外表年齡的研究，到陽光下的穩定度，整理4個喜歡黑髮的理由，也聊聊想留住深色頭髮時，可以怎麼選擇。",
+    "coverAlt": "留著自然黑髮的女性站在明亮窗邊，微笑著把頭髮撥到耳後",
+    "coverImage": "/blog/why-we-love-black-hair.webp",
+    "authorType": "Organization",
+    "content": [
+      {
+        "type": "p",
+        "text": "早上出門前，你對著鏡子把頭髮撥到耳後。窗邊的光剛好落下來，髮絲上浮出一道柔柔的亮。沒有特別造型，整個人看起來卻很有精神。"
+      },
+      {
+        "type": "p",
+        "text": "黑髮對我們來說太熟悉了，熟悉到很少停下來想：它究竟好看在哪裡？"
+      },
+      {
+        "type": "p",
+        "text": "有趣的是，研究頭髮的人真的認真看過這件事。有人測量不同髮色的光澤，也有人請受試者看照片猜年齡。下面這 4 個理由，有些你可能早就感覺到了，只是還沒有人告訴你為什麼。"
+      },
+      {
+        "type": "h2",
+        "text": "1. 黑髮的光澤，藏在顏色裡"
+      },
+      {
+        "type": "p",
+        "text": "同樣是健康的頭髮，為什麼黑髮看起來特別亮？[《化妝品科學期刊》的一篇髮色研究](https://library.scconline.org/v055n05/1)比較了天然的金髮、棕髮和黑髮，發現髮色越深，光澤越高。"
+      },
+      {
+        "type": "p",
+        "text": "原因在黑色素。黑色素會吸收光線，讓四處散開的光變少，而髮絲表面直接反射的光大致不變。背景暗了，那道亮光就更清楚，有點像夜裡的燈特別醒目。"
+      },
+      {
+        "type": "h2",
+        "text": "2. 髮色，是年輕感的一部分"
+      },
+      {
+        "type": "p",
+        "text": "說到看起來年輕，我們常先想到皮膚。不過，頭髮也在照片裡。"
+      },
+      {
+        "type": "p",
+        "text": "[一項丹麥雙胞胎研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC2779449/)請人看照片，估計 59 到 81 歲女性的年齡。在看得到頭髮的照片裡，有使用染髮產品的女性，看起來比同齡人平均年輕約 1.7 歲。"
+      },
+      {
+        "type": "p",
+        "text": "[2025 年的另一項研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC12094188/)則用同一張臉做比較，只改變髮色。沒有灰髮的版本，被認為比灰髮版本年輕。"
+      },
+      {
+        "type": "p",
+        "text": "這兩項研究比的是有沒有染髮、有沒有灰髮，並不是只看黑髮，受試的臉孔也以歐洲人為主，所以不必把數字直接套在自己身上。但它們說明了一件讓人開心的事：髮色是年輕感的一部分，而且是我們可以自己選擇的那一部分。"
+      },
+      {
+        "type": "h2",
+        "text": "3. 天然的黑，在陽光下比較穩定"
+      },
+      {
+        "type": "p",
+        "text": "黑色素不只帶來顏色。[一篇探討日光與頭髮老化的回顧文章](https://pmc.ncbi.nlm.nih.gov/articles/PMC2938585/)指出，頭髮裡的色素會吸收光線，幫忙保護頭髮的蛋白質；和淺色頭髮相比，深色頭髮更能抵抗光線造成的分解。"
+      },
+      {
+        "type": "p",
+        "text": "這說的是頭髮天生的黑色素，不是染上去的顏色。黑髮也一樣喜歡被照顧，[美國皮膚科醫學會](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips)就建議，外出時可以戴頂寬邊帽，替頭髮擋擋太陽。"
+      },
+      {
+        "type": "h2",
+        "text": "4. 靠近原本的髮色，對頭髮也比較溫柔"
+      },
+      {
+        "type": "p",
+        "text": "如果你天生就是黑髮，留在深色還有一個好處。美國皮膚科醫學會的[染髮建議](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips)提到，選擇和天然髮色相差三個色階以內的顏色比較好，而且通常染深比染淺理想；要染淺超過三個色階，需要更多雙氧水，對頭髮的傷害也更大。"
+      },
+      {
+        "type": "p",
+        "text": "換句話說，喜歡黑髮的人，不需要離自己原本的樣子太遠。"
+      },
+      {
+        "type": "h2",
+        "text": "有了白髮，還可以喜歡黑髮嗎？"
+      },
+      {
+        "type": "p",
+        "text": "當然可以。有人喜歡讓銀白自然長出來，也有人看到鏡子裡熟悉的深色頭髮，就覺得今天的自己很對味。兩種都很好看，重點是那是你喜歡的樣子。"
+      },
+      {
+        "type": "p",
+        "text": "如果想用染髮留住深色，[食藥署提醒](https://www.mohw.gov.tw/fp-16-18876-1.html)，染髮前先做皮膚過敏性測試，48 小時後沒有異常再染；頭皮有傷口時不要染。多留這兩天，換一次安心的染髮。"
+      },
+      {
+        "type": "h2",
+        "text": "想整理白髮，沐璿可以怎麼陪你"
+      },
+      {
+        "type": "p",
+        "text": "沐璿的天然植物染主要呈現自然紅棕色系，實際髮色會依白髮比例、原本髮色和髮質而有所不同。如果你喜歡偏深、接近原本髮色的感覺，諮詢時可以直接告訴我們，先了解自己的頭髮適合呈現什麼樣的顏色，再決定要不要染。"
+      },
+      {
+        "type": "p",
+        "text": "可以先看看[草本護髮服務](https://muxuantw.com/services)，或透過[聯絡頁面](https://muxuantw.com/contact)諮詢。預約時，也請告知過敏史和最近的頭皮狀況。"
+      },
+      {
+        "type": "p",
+        "text": "下次經過窗邊，不妨停一下，看看光落在頭髮上的樣子。或者翻出一張你最喜歡的自己的照片，看看那時候的髮色。你喜歡黑髮的理由，也許就在裡面。"
+      },
+      {
+        "type": "ref",
+        "links": [
+          {
+            "text": "Journal of Cosmetic Science（2004）：Effect of hair color on luster",
+            "url": "https://library.scconline.org/v055n05/1"
+          },
+          {
+            "text": "PLoS ONE（2009）：Why Some Women Look Young for Their Age",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2779449/"
+          },
+          {
+            "text": "Frontiers in Psychology（2025）：Gray hair influences perceived age and social perceptions",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12094188/"
+          },
+          {
+            "text": "Photoaggravation of Hair Aging（回顧文章）",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938585/"
+          },
+          {
+            "text": "美國皮膚科醫學會：Coloring and perming tips for healthier-looking hair",
+            "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips"
+          },
+          {
+            "text": "衛生福利部食品藥物管理署：染髮要顧髮 食藥署教你小心染",
+            "url": "https://www.mohw.gov.tw/fp-16-18876-1.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "winter-dry-itchy-scalp",
     "title": "冬天頭皮又乾又癢？寒流天最容易忽略的3個習慣",
     "seoTitle": "冬天頭皮乾癢怎麼辦？熱水澡、吹風機與洗髮習慣｜沐璿草本護髮",
