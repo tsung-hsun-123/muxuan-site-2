@@ -17,7 +17,7 @@ export default function Contact() {
             讓沐璿為您找回頭皮的健康與自信
           </p>
           <p className="text-muted-foreground mb-10">
-            台北、嘉義、新加坡共五間門市，
+            台北、嘉義、高雄、新加坡共六間門市，
             <Link href="/locations" className="text-primary underline underline-offset-4">
               查看門市資訊
             </Link>

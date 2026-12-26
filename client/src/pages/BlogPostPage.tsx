@@ -267,7 +267,7 @@ export default function BlogPostPage() {
       const existing = document.getElementById("article-jsonld");
       if (existing) existing.remove();
       document.title = "沐璿草本護髮 | 天然・安全・有效";
-      const defaultDesc = "沐璿草本護髮中心採用中醫師調製草本配方，嚴選當歸、人蔘、何首烏等天然中藥材，專業改善白髮、落髮、頭皮屑等問題。台北、嘉義、新加坡服務。";
+      const defaultDesc = "沐璿草本護髮中心採用中醫師調製草本配方，嚴選當歸、人蔘、何首烏等天然中藥材，專業改善白髮、落髮、頭皮屑等問題。台北、嘉義、高雄、新加坡服務。";
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute("content", defaultDesc);
       const canonical = document.querySelector('link[rel="canonical"]');

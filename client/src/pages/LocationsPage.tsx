@@ -29,7 +29,7 @@ import locations from "@/data/locations.json";
 
 
 const ALL_TAG = "全部";
-const tags = [ALL_TAG, "台北", "嘉義", "新加坡"];
+const tags = [ALL_TAG, "台北", "嘉義", "高雄", "新加坡"];
 
 export default function LocationsPage() {
   const { openLineModal } = useLineModal();
@@ -37,7 +37,7 @@ export default function LocationsPage() {
 
   useSeo({
     title: "門市地點與營業時間 | 沐璿草本護髮中心",
-    description: "沐璿草本護髮中心五處門市：台北華山店忠孝東路（02-23967893）、台北林森店林森北路（0901371301）、嘉義市吳鳳南路（05-2222166）、嘉義縣府祥和一路（05-3628586）、新加坡Bedok（+65 6538 9589）。",
+    description: "沐璿草本護髮中心六處門市：台北華山店忠孝東路（02-23967893）、台北林森店林森北路（0901371301）、嘉義市吳鳳南路（05-2222166）、嘉義縣府祥和一路（05-3628586）、高雄市苓雅區福建街（07-5367572）、新加坡Bedok（+65 6538 9589）。",
     canonical: "https://muxuantw.com/locations",
     ogTitle: "門市地點 | 沐璿草本護髮中心",
     jsonLd: {
@@ -109,7 +109,7 @@ export default function LocationsPage() {
               </h1>
 
               <p className="text-muted-foreground text-base md:text-lg mb-8 leading-relaxed">
-                歡迎蒞臨體驗最純淨的草本護髮，我們在台北、嘉義與新加坡等地恭候您的光臨。
+                歡迎蒞臨體驗最純淨的草本護髮，我們在台北、嘉義、高雄與新加坡等地恭候您的光臨。
               </p>
 
             </motion.div>
@@ -206,10 +206,12 @@ export default function LocationsPage() {
                         </div>
 
                         {/* Closed days */}
-                        <div className="flex items-center gap-3">
-                          <CalendarX className="w-5 h-5 text-primary shrink-0" />
-                          <span className="text-muted-foreground">公休：{loc.closed}</span>
-                        </div>
+                        {loc.closed && (
+                          <div className="flex items-center gap-3">
+                            <CalendarX className="w-5 h-5 text-primary shrink-0" />
+                            <span className="text-muted-foreground">公休：{loc.closed}</span>
+                          </div>
+                        )}
                       </div>
                     </address>
 

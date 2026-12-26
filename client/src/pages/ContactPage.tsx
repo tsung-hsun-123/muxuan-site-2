@@ -50,6 +50,12 @@ const locations = [
     hours: "週二至週六 09:00–18:00",
   },
   {
+    name: "高雄店",
+    address: "高雄市苓雅區福建街48號",
+    phone: "07-5367572",
+    hours: "請來電洽詢",
+  },
+  {
     name: "新加坡店",
     address: "BLK 530 Bedok North Street 3, #01-646",
     phone: "+65 6538 9589",
@@ -72,7 +78,7 @@ const contactJsonLd = {
       "url": "https://muxuantw.com/contact",
       "inLanguage": "zh-TW",
       "name": "聯絡沐璿草本護髮中心",
-      "description": "透過LINE、電話聯絡或親自到店諮詢預約。台北（兩店）、嘉義（市區店、縣府店）、新加坡共五處門市歡迎您。",
+      "description": "透過LINE、電話聯絡或親自到店諮詢預約。台北（兩店）、嘉義（市區店、縣府店）、高雄、新加坡共六處門市歡迎您。",
       "provider": { "@id": "https://muxuantw.com/#organization" },
     },
   ],
@@ -82,7 +88,7 @@ export default function ContactPage() {
   const { openLineModal } = useLineModal();
   useSeo({
     title: "聯絡我們 | 沐璿草本護髮中心",
-    description: "透過LINE或電話聯絡沐璿草本護髮中心，預約頭皮護理諮詢。台北（兩店）、嘉義（市區店與縣府店）、新加坡共五處門市歡迎您。",
+    description: "透過LINE或電話聯絡沐璿草本護髮中心，預約頭皮護理諮詢。台北（兩店）、嘉義（市區店與縣府店）、高雄、新加坡共六處門市歡迎您。",
     canonical: "https://muxuantw.com/contact",
     ogTitle: "聯絡我們 | 沐璿草本護髮中心",
     jsonLd: contactJsonLd,

@@ -3,7 +3,7 @@ import { useEffect } from "react";
 const DEFAULTS = {
   title: "沐璿草本護髮 | 天然・安全・有效",
   description:
-    "沐璿草本護髮中心採用中醫師調製草本配方，嚴選當歸、人蔘、何首烏等天然中藥材，專業改善白髮、落髮、頭皮屑等問題。台北、嘉義、新加坡服務。",
+    "沐璿草本護髮中心採用中醫師調製草本配方，嚴選當歸、人蔘、何首烏等天然中藥材，專業改善白髮、落髮、頭皮屑等問題。台北、嘉義、高雄、新加坡服務。",
   canonical: "https://muxuantw.com",
   ogTitle: "沐璿草本護髮中心｜天然草本護髮・頭皮SPA",
   ogImage: "https://muxuantw.com/opengraph.jpg",
